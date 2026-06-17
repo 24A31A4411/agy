@@ -1,0 +1,30 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Flask run cache
+.webassets-cache
+instance/
+
+# Local env files
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# Local portable Git binaries
+git-portable/
